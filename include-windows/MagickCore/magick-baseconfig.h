@@ -58,7 +58,7 @@
   the built ImageMagick to any directory on any directory on any machine,
   then do not use this setting.
 */
-#define MAGICKCORE_INSTALLED_SUPPORT
+#undef MAGICKCORE_INSTALLED_SUPPORT
 
 /*
   Specify size of PixelPacket color Quantums (8, 16, or 32).
@@ -90,12 +90,12 @@
 /*
   Exclude deprecated methods in MagickCore API
 */
-#undef MAGICKCORE_EXCLUDE_DEPRECATED
+#define MAGICKCORE_EXCLUDE_DEPRECATED
 
 /*
   Define to only use the built-in (in-memory) settings.
 */
-#define MAGICKCORE_ZERO_CONFIGURATION_SUPPORT 0
+#define MAGICKCORE_ZERO_CONFIGURATION_SUPPORT 1
 
 /*
   Define to use the bzip2 compression library

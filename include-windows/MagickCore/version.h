@@ -38,7 +38,7 @@ extern "C" {
 #define MagickppLibAddendum  "-47"
 #define MagickppLibInterface  5
 #define MagickppLibMinInterface  5
-#define MagickGitRevision  "82572af:20250329"
+#define MagickGitRevision  "82572afc8:20250329"
 #define MagickReleaseDate  "2025-03-29"
 #define MagickAuthoritativeLicense  \
   "https://imagemagick.org/script/license.php"
